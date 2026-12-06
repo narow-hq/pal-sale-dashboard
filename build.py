@@ -17,6 +17,9 @@ def build(root=ROOT):
     shutil.copytree(root / 'public', output, dirs_exist_ok=True)
     (output / 'deals.json').write_text(json.dumps(payload, ensure_ascii=False), encoding='utf-8')
     (output / 'status.json').write_text(json.dumps({'checkedAt': feed['checked_at'], 'deals': len(feed['seen']), 'uptime': 'daily-0900-jst'}, ensure_ascii=False), encoding='utf-8')
+    skill = root / 'SKILL.md'
+    if skill.exists():
+        (output / 'SKILL.md').write_text(skill.read_text(encoding='utf-8'), encoding='utf-8')
     (output / '.nojekyll').touch()
     return output
 

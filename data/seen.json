@@ -1345,7 +1345,26 @@
       "serviceSummary": "AnthropicのAI。文書作成、情報整理、分析、開発などの作業を支援。",
       "serviceUrl": "https://claude.com/product/overview",
       "campaignType": "期間限定リセット特典"
+    },
+    {
+      "name": "Grok for Builders free Ultra access",
+      "url": "https://grok.com/builders",
+      "deadline": null,
+      "titleJa": "Grok for Builders: 開発者・OSSメンテナへ無料Ultra付与",
+      "group": "AIサービス",
+      "field": "総合AI / コーディングエージェント",
+      "offerType": "申込制の無料付与",
+      "benefit": "承認で Grok Ultra 無料（$200/月相当）+ ビルド用トークン + 新モデル・機能の先行アクセス + 開発チームへの直接回線。1アカウント1共有利用枠で Grok Build / Grok API / Chat・Imagine・Voice / Grok Bot を涵盖",
+      "description": "xAI（SpaceXAI）が2026-12-04に開始。Grokで構築する開発者・ビルダー・OSSメンテナ対象の申請制プログラム。grok.com/builders の Apply to join から申請。Grok製品責任者 Eric Zakariasson のX告知（12/4）。公式ページに終了日の記載なし。",
+      "conditions": "開発者・OSSメンテナ対象（承認制）。公式ページに地域制限の記載なし。Grok自体は日本で利用可能（Xヘルプ・日本App Store）だが、申請フォームはログイン要請で未実測。出典: 公式 grok.com/builders（2026-12-06確認）＋ @ericzakariasson X告知（2026-12-04）。",
+      "discount": null,
+      "starts": "2026-12-04",
+      "checkedAt": "2026-12-06",
+      "addedAt": "2026-12-06",
+      "serviceSummary": "xAIのAIサービス。コーディングエージェント Grok Build、API、Chat、Grok Bot などを1サブスクで。",
+      "serviceUrl": "https://x.ai",
+      "campaignType": "無料付与プログラム（申請制）"
     }
   ],
-  "checked_at": "2026-12-05T00:10:09+00:00"
+  "checked_at": "2026-12-06T00:10:26+00:00"
 }

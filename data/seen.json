@@ -409,25 +409,6 @@
       "campaignType": "ブラックフライデー"
     },
     {
-      "name": "Devin Bot free credits via Poke pitch",
-      "url": "https://poke.com/bots",
-      "deadline": "2026-11-23T17:00:00+09:00",
-      "titleJa": "Pokeに企画を売り込んでDevin Botを無料で使う",
-      "group": "AIサービス",
-      "field": "開発・API",
-      "offerType": "クレジット",
-      "benefit": "Devin Botの無料利用（1アカウント最大$10,000分のクレジット、多くは1か月分のDevin Max相当）",
-      "description": "Cognitionのキャンペーン。Apple MessagesでPokeに作りたいものを売り込み、交渉した分のDevin Botクレジットがもらえる。Devin Botは通常は月$200以上のプラン向け。",
-      "conditions": "Apple Messages（iMessage）限定。先着1万アカウントで、枠は順次開放。受け取りにはDevinアカウントでのStripe登録が必要。締切は報道ベースで太平洋時間11/23 0:00（日本時間11/23 17:00）、公式ページに期限の記載なし。",
-      "discount": null,
-      "starts": "2026-11-18",
-      "checkedAt": "2026-11-21",
-      "addedAt": "2026-11-21",
-      "serviceSummary": "Devin Botは、Slack・Linear・Sentryなどから仕事を拾い、複数のDevinセッションを並行で動かして開発を進める常駐型のAIエンジニアリングエージェント。",
-      "serviceUrl": "https://devin.ai/bots",
-      "campaignType": "プラン＋クレジット配布"
-    },
-    {
       "name": "Sakura AI Engine GLM-5.3-Flash / DeepSeek-V4.1-Flash free preview",
       "url": "https://cloud.sakura.ad.jp/news/2026/11/18/glm-5-3-flash_deepseek-v4-1-flash-1017_pubpreview/",
       "deadline": null,
@@ -1364,7 +1345,26 @@
       "serviceSummary": "xAIのAIサービス。コーディングエージェント Grok Build、API、Chat、Grok Bot などを1サブスクで。",
       "serviceUrl": "https://x.ai",
       "campaignType": "無料付与プログラム（申請制）"
+    },
+    {
+      "name": "Qoder MiniMax M4 daily free quota",
+      "url": "https://docs.qoder.com/events/minimax-m4-discount",
+      "deadline": "2026-12-13T01:00:00+09:00",
+      "titleJa": "Qoder · MiniMax M4 毎日無料枠（12/8〜12）",
+      "group": "AIサービス",
+      "field": "開発エージェント",
+      "offerType": "期間限定無料",
+      "benefit": "MiniMax M4の毎日無料枠が0x課金（クレジット消費なし）。枠を使い切っても20%オフ（0.16x）で継続利用可",
+      "description": "Qoder Internationalが2026-12-08 01:00 JSTから12-13 01:00 JST（UTC+8の12/12 24:00）まで、新規登録者と既存の個人有料ユーザーにMiniMax M4の毎日無料枠を自動付与。毎日00:00（UTC+8）にリセット、未使用分は消滅、同一アカウントでQoder全製品と共有。登録・引換不要。公式ドキュメント12/8実読、公式X告知投稿は表示23.99万・返信44（12/8共有ブラウザ実読）。",
+      "conditions": "無料枠は新規登録者と個人有料プラン（Lite/Pro/Pro+/Ultra）が対象。無料ユーザーとTeams/Enterpriseは対象外で20%オフ（0.16x）のみ。Qoder Internationalでの提供（日本からも利用可、既存Qoder案件と同プラン）。実行時に他モデルを呼ぶ機能は通常の課金。終了後は通常係数に戻り、20%オフ終了日は事前告知と記載",
+      "discount": null,
+      "starts": "2026-12-08",
+      "checkedAt": "2026-12-08",
+      "addedAt": "2026-12-08",
+      "serviceSummary": "Qoder（Alibaba系）のエージェント型コーディングプラットフォーム。マルチモデル・クレジット倍率制",
+      "serviceUrl": "https://qoder.com/",
+      "campaignType": "期間限定モデル無料"
     }
   ],
-  "checked_at": "2026-12-07T00:07:56+00:00"
+  "checked_at": "2026-12-08T00:09:09+00:00"
 }

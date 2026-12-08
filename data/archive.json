@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "name": "Devin Bot free credits via Poke pitch",
+    "url": "https://poke.com/bots",
+    "deadline": "2026-11-23T17:00:00+09:00",
+    "titleJa": "Pokeに企画を売り込んでDevin Botを無料で使う",
+    "group": "AIサービス",
+    "field": "開発・API",
+    "offerType": "クレジット",
+    "benefit": "Devin Botの無料利用（1アカウント最大$10,000分のクレジット、多くは1か月分のDevin Max相当）",
+    "description": "Cognitionのキャンペーン。Apple MessagesでPokeに作りたいものを売り込み、交渉した分のDevin Botクレジットがもらえる。Devin Botは通常は月$200以上のプラン向け。",
+    "conditions": "Apple Messages（iMessage）限定。先着1万アカウントで、枠は順次開放。受け取りにはDevinアカウントでのStripe登録が必要。締切は報道ベースで太平洋時間11/23 0:00（日本時間11/23 17:00）、公式ページに期限の記載なし。",
+    "discount": null,
+    "starts": "2026-11-18",
+    "checkedAt": "2026-11-21",
+    "addedAt": "2026-11-21",
+    "serviceSummary": "Devin Botは、Slack・Linear・Sentryなどから仕事を拾い、複数のDevinセッションを並行で動かして開発を進める常駐型のAIエンジニアリングエージェント。",
+    "serviceUrl": "https://devin.ai/bots",
+    "campaignType": "プラン＋クレジット配布"
+  }
+]

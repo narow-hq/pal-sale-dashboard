@@ -1364,7 +1364,26 @@
       "serviceSummary": "Qoder（Alibaba系）のエージェント型コーディングプラットフォーム。マルチモデル・クレジット倍率制",
       "serviceUrl": "https://qoder.com/",
       "campaignType": "期間限定モデル無料"
+    },
+    {
+      "name": "Meta Muse Ember 1.1 free API until December 15",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "deadline": "2026-12-16T16:59:00+09:00",
+      "titleJa": "Meta Muse Ember 1.1 · API無料（12/15まで）",
+      "group": "AIサービス",
+      "field": "開発・API",
+      "offerType": "期間限定無料",
+      "benefit": "Muse Ember 1.1の入出力・キャッシュ入力が無料（OpenRouterの:free経由なら日本からも利用可）",
+      "description": "Metaの小型・高速モデルMuse Ember 1.1。エージェントのサブエージェント用途に向き、テキスト・画像・音声・動画入力に対応。期間中はMeta Model APIのほかGoogle Cloud・OpenCode・OpenRouter・Oracle・Vercelでも$0。",
+      "conditions": "無料は12/15 23:59 PT（日本時間12/16 16:59）まで。終了後は入力$0.07／出力$0.35（100万トークン）、キャッシュ入力$0.002で、長文プレミアムなし。日本からはOpenRouterの無料ルート（meta/muse-ember-1.1:free）で利用できることを公式ページで確認（12/9）。Meta Model API直契約の国別制限とカード要否は未確認。OpenRouterの無料モデルはアカウントのみで利用可、レート制限あり。",
+      "discount": null,
+      "starts": "2026-12-08",
+      "checkedAt": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "serviceSummary": "MetaのモデルAPI（OpenAI互換）。Muse Emberはサブエージェント向けの小型実行モデル。",
+      "serviceUrl": "https://dev.meta.ai/products/meta-model-api",
+      "campaignType": "期間限定モデル無料"
     }
   ],
-  "checked_at": "2026-12-08T00:09:09+00:00"
+  "checked_at": "2026-12-09T00:11:17+00:00"
 }

@@ -155,8 +155,9 @@
       "field": "総合AI",
       "offerType": "クレジット",
       "benefit": "10〜30% OFF",
-      "description": "追加利用のバンドル購入が割引。",
-      "conditions": "通常の月額・年額プランではなく追加利用分。割引率はバンドルごとに異なります。",
+      "description": "追加利用のバンドル購入が10〜30%割引。ただし12/7購入分から失効期限が付いた。日本アカウントは9/10購入分から6か月で失効する特例が適用されており、期限切れ前に使い切る前提での購入判断が必要。",
+      "conditions": "通常の月額・年額プランではなく追加利用分。割引率はバンドルごとに異なります。【2026-12-07からの条件変更】12/7以降購入のusage credits（単発・バンドル・自動チャージ全て）は購入から12か月で失効し、未使用分は消える。12/6以前の購入分は無期限のまま。日本は特例で2026-09-10以降の購入分から6か月失効。カナダ・台湾は失効なし。出典: 公式ヘルプセンター「Manage usage credits」＋Consumer Credit Terms（12/10確認）。まとめ買い前に失効日を必ず確認すること。",
+      "checkedAt": "2026-12-10",
       "addedAt": "2026-11-19",
       "serviceSummary": "AnthropicのAI。文書作成、情報整理、分析、開発などの作業を支援。",
       "serviceUrl": "https://claude.com/product/overview",
@@ -1383,7 +1384,26 @@
       "serviceSummary": "MetaのモデルAPI（OpenAI互換）。Muse Emberはサブエージェント向けの小型実行モデル。",
       "serviceUrl": "https://dev.meta.ai/products/meta-model-api",
       "campaignType": "期間限定モデル無料"
+    },
+    {
+      "name": "Google AI Ultra coding agent pilot (Gemini 4 in 7 tools)",
+      "url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps",
+      "deadline": "2027-01-09",
+      "titleJa": "Google AI Ultra · OpenCode等の7ツールでGemini 4を別枠利用（〜1/9）",
+      "group": "AIサービス",
+      "field": "API・モデル",
+      "offerType": "プラン特典のパイロット",
+      "benefit": "Ultra契約者へ個人プランの月額枠とは別のボーナス枠を毎月付与。OpenCode・Amp・Pi・OpenClaw・Hermes Agent・omp・Vercel fxでGemini 4（Neon/Carbon/Hydrogen）と3.5 Flash-Liteを公式対応のサインインで追加費用なしに利用可。既存のAntigravity・Geminiアプリ・AI Studioの上限は減らない",
+      "description": "Google公式ブログとAI Studioドキュメントが2026-12-09公開。固定30日パイロットで2027-01-09まで。公式X @GoogleAIStudio告知（12/10 08:05 JST、表示2.53万・返信29・リポスト45・いいね378は12/10共有ブラウザ実読）。公式本文に「Global availability: Google AI UltraとGemini APIの両方対応の国・地域でグローバル提供」と明記。OpenCodeが公式対応なのでOpenBot利用者はいまの入口のまま試せる。使い切ったら有料Gemini APIキーへ切替可（Ultra同月のAPIクレジットを充当）。",
+      "conditions": "対象は個人Google AI Ultraのみ（@gmail.com、支払い中のファミリープラン管理者も含む）。共有ファミリーメンバー、Pro/Plus、Workspace/教育、Ultra for Businessは対象外。対象アプリの組み込み「Google AI Ultra plan」接続のみ正規で、Antigravityログインの再利用や非公式プラグイン利用はアクセス永久喪失の可能性。枠量は未公開（担当返信で「小さい月次枠」、使用量メーターは後日実装）。個人プランのデータ条項では第三者アプリ経由のプロンプト・コードが記録され改善に使われ得るため機密コードは避ける。対象地域はGoogle AI UltraとGemini APIの両方が使える国・地域（日本は両方対応、同サイトの既存案件で確認済）。",
+      "discount": null,
+      "starts": "2026-12-09",
+      "checkedAt": "2026-12-10",
+      "addedAt": "2026-12-10",
+      "serviceSummary": "Geminiアプリ・AI Studio・Antigravity等を束ねるGoogleの最上位個人AIサブスク（Ultra 5x $99.99/月・Ultra 20x $199.99/月）。",
+      "serviceUrl": "https://one.google.com/about/google-ai-plans/",
+      "campaignType": "プラン特典パイロット"
     }
   ],
-  "checked_at": "2026-12-09T00:11:17+00:00"
+  "checked_at": "2026-12-10T00:14:57+00:00"
 }

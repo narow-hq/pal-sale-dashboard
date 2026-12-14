@@ -437,9 +437,9 @@
       "offerType": "モデル割引",
       "benefit": "有料CopilotプランでFusion経由のモデル利用料が30%オフ",
       "description": "Copilot Fusionで使ったモデルの単価を割引。Copilotプラン自体の料金は対象外。",
-      "conditions": "公式ドキュメントと料金ページが「2026-12-31まで有料CopilotプランでFusion利用時のモデル料金30%割引」と明示（11/22時点の記録は11/30とされていたが延長確定）。プラン自体の料金は対象外。High・Maxでは1タスクで複数モデル分消費の可能性あり。",
+      "conditions": "公式ドキュメントと料金ページが、2026-12-31まで有料CopilotプランでFusion利用時のモデル料金を30%割引と明示（11/22時点の記録は11/30とされていましたが延長確定）。プラン自体の料金は対象外。High・Maxでは1タスクで複数モデル消費の可能性あり。12/14追記: 公式docsが「Copilot Fusionは全GitHub Copilotプランで利用可能」と明記し、FreeプランでもFusionが選べるようになった（30%割引は有料プランのみ）",
       "discount": 30,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-14",
       "addedAt": "2026-11-22",
       "serviceSummary": "GitHub Copilotはコード補完・開発支援サービス。Fusionはタスクに合わせてモデルを自動選択します。",
       "serviceUrl": "https://github.com/features/copilot",
@@ -1403,7 +1403,26 @@
       "serviceSummary": "Qoder（Alibaba系）のエージェント型コーディングプラットフォーム。マルチモデル・クレジット倍率制",
       "serviceUrl": "https://qoder.com/",
       "campaignType": "初回購入割引"
+    },
+    {
+      "name": "Gemini Transcribe 1 / Live 1 API free tier",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+      "deadline": null,
+      "titleJa": "Gemini Transcribe 1 · 書き起こしAPI無料枠（12/10公開）",
+      "group": "AIサービス",
+      "field": "音声・文字起こし",
+      "offerType": "API無料枠",
+      "benefit": "Gemini API無料枠で入力・出力とも無料（レート制限あり）。音声8時間/件、93言語（日本語ja-JP対応）、話者分離8人、ワードレベル時刻タグ、カスタム語彙1000語",
+      "description": "Googleが12/10に公開した書き起こしモデル。従来版gemini-3.5-transcribeの差し替えアップグレード。有料枠の実効価格は約0.19ドル/時間（Transcribe 1）、0.38ドル/時間（Live 1）。無料枠はコンテンツが製品改善に使われる（公式terms）",
+      "conditions": "公式料金ページでFree Tier=Free of chargeを確認（12/14）。AI Studio/Gemini APIは日本から利用可（既存Gemini無料枠と同経路）。無料枠はレート制限あり。リアルタイム版はLive API経由。X上の「アプリ無料枠合計10分」等の数字は未確認",
+      "discount": null,
+      "starts": "2026-12-10",
+      "checkedAt": "2026-12-14",
+      "addedAt": "2026-12-14",
+      "serviceSummary": "Googleの音声認識API。会議・動画・電話の文字起こしや字幕素材作りに使える",
+      "serviceUrl": "https://aistudio.google.com/",
+      "campaignType": "モデル公開に伴う無料枠"
     }
   ],
-  "checked_at": "2026-12-13T00:10:51+00:00"
+  "checked_at": "2026-12-14T00:09:30+00:00"
 }

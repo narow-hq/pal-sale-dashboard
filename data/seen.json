@@ -1307,7 +1307,45 @@
       "serviceSummary": "Googleの生成AIサブスクリプション（Gemini上位プランとストレージ特典）",
       "serviceUrl": "https://gemini.google/jp/",
       "campaignType": "学生割無料"
+    },
+    {
+      "name": "Vercel Holiday Bundle Pro+Token Pass $10",
+      "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "deadline": "2027-01-03",
+      "titleJa": "Vercel · ホリデーバンドル",
+      "group": "AIサービス",
+      "field": "開発・API",
+      "offerType": "定額割引",
+      "benefit": "Pro+Token Pass 初月 $10（$100分トークン付）",
+      "description": "条件を満たすチームがProとToken Passの初月を$10で利用可。最大$100のトークン、Proの$20/月インフラクレジット、対象ドメイン1年無料つき。",
+      "conditions": "ProとToken Passどちらも未利用のチームが対象。2026-12-18 13:30 PST〜2027-01-03 23:59 PST。初月後は$25/月に自動更新（解約要）。トークンはAI Gatewayの対象モデルのみ。公式告知に地域制限の記載なし（グローバル自己申込）。",
+      "discount": 60,
+      "starts": "2026-12-18T13:30:00-08:00",
+      "checkedAt": "2026-12-19",
+      "addedAt": "2026-12-19",
+      "serviceSummary": "開発向けホスティングとマルチモデルAPIゲートウェイ（AI Gateway）。",
+      "serviceUrl": "https://vercel.com/ai-gateway",
+      "campaignType": "期間限定バンドル"
+    },
+    {
+      "name": "CometAPI Christmas Sale 2026",
+      "url": "https://www.cometapi.com/ja/campaigns/christmas/",
+      "deadline": "2026-12-31",
+      "titleJa": "CometAPI · クリスマス",
+      "group": "AIサービス",
+      "field": "開発・API",
+      "offerType": "API割引",
+      "benefit": "対象21モデル 最大22%割引＋利用額還元",
+      "description": "GPT-6.2系・Gemini 4 Neonなど対象21モデルが公式価格の78%。期間中の累計利用額に応じ残高還元（$50で+$1、$1,000で+$21、各段階1回）。",
+      "conditions": "2026-12-18 00:00〜2026-12-31 23:59（UTC+0）。新規・既存とも参加可、還元は24時間以内に自動入金・API利用のみ使用可。日本語公式ページあり。アグリゲータ経由のためデータ利用条件は要確認。",
+      "discount": 22,
+      "starts": "2026-12-18T00:00:00+00:00",
+      "checkedAt": "2026-12-19",
+      "addedAt": "2026-12-19",
+      "serviceSummary": "GPT・Claude・Geminiなど複数のAPIを1つのAPIで呼ぶアグリゲータ。",
+      "serviceUrl": "https://www.cometapi.com/",
+      "campaignType": "クリスマスキャンペーン"
     }
   ],
-  "checked_at": "2026-12-18T00:11:11+00:00"
+  "checked_at": "2026-12-19T00:04:06+00:00"
 }

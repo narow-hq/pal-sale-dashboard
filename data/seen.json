@@ -341,22 +341,6 @@
       "campaignType": "年額プラン＋クレジット特典"
     },
     {
-      "name": "JoggAI Black Friday up to double video credits",
-      "url": "https://www.jogg.ai/black-friday/",
-      "deadline": "2026-12-05T13:59:00+09:00",
-      "titleJa": "JoggAI ブラックフライデー · 動画クレジット最大2倍",
-      "group": "AIサービス",
-      "field": "画像・動画",
-      "offerType": "クレジット",
-      "benefit": "対象プランの動画制作クレジットを同じ料金で最大100%増量",
-      "conditions": "新規契約・対象アップグレード限定。増量率は抽選で決まり、同じプランと請求周期での対象更新にも適用。12月4日23:59（米国東部標準時）＝日本時間12月5日13:59まで。",
-      "checkedAt": "2026-11-20",
-      "addedAt": "2026-11-20",
-      "serviceSummary": "AIアバターを使ってプレゼンター付きの動画を作成するサービスです。",
-      "serviceUrl": "https://www.jogg.ai/black-friday/",
-      "campaignType": "ブラックフライデー"
-    },
-    {
       "name": "Sakura AI Engine GLM-5.3-Flash / DeepSeek-V4.1-Flash free preview",
       "url": "https://cloud.sakura.ad.jp/news/2026/11/18/glm-5-3-flash_deepseek-v4-1-flash-1017_pubpreview/",
       "deadline": null,
@@ -1345,7 +1329,61 @@
       "serviceSummary": "GPT・Claude・Geminiなど複数のAPIを1つのAPIで呼ぶアグリゲータ。",
       "serviceUrl": "https://www.cometapi.com/",
       "campaignType": "クリスマスキャンペーン"
+    },
+    {
+      "name": "OpenAI Skydive holiday free hour",
+      "url": "https://help.openai.com/ja-jp/articles/20001745-using-skydive-on-mac-and-windows",
+      "deadline": "2027-01-03T03:00:00+09:00",
+      "titleJa": "ChatGPT Skydive · ホリデー無料枠（Plus/Business Standard）",
+      "group": "AIサービス",
+      "field": "総合AI",
+      "offerType": "期間限定無料",
+      "benefit": "Plus／Business StandardでSkydiveを毎週最大60分無料（〜2027/1/2 10:00 PT）",
+      "description": "ChatGPTデスクトップアプリの操作エージェントSkydiveを、ホリデー期間中は対象者が毎週最大60分・Default速度で無料体験できる。ChatGPT PlusはEEA・英国・スイス以外の地域、Business Standard席はChatGPT Business提供地域すべてで対象。対象者は自動付与で申込・購入不要。公式日本語ヘルプで日本からの対象（Plusは欧州経済領域・英国・スイス除く地域）を確認。",
+      "conditions": "公式日本語ヘルプ・英語Skydive holiday promo（2026-12-20更新確認）。対象ユーザー・地域へ順次展開中のため、サイドバーにSkydiveが無い場合はChatGPTアプリを更新して再起動。MacはmacOS 26以降、WindowsはChatGPTデスクトップアプリ。初回利用から7日ごとに1時間リセット、Codex利用枠とは別枠。期限は2027-01-02 10:00 PT（2027-01-03 03:00 JST）で、以降はPro等へアップグレードしない限り利用不可。無料枠超過後はDefaultで50クレジット/分。Skydiveの画面・音声データは保持・学習利用なし（Skydiveから開いたChatGPT会話は通常の学習設定）。",
+      "discount": null,
+      "checkedAt": "2026-12-20",
+      "addedAt": "2026-12-20",
+      "serviceSummary": "OpenAIのChatGPTデスクトップアプリで、画面上の操作を案内・代行するAIエージェント。",
+      "serviceUrl": "https://chatgpt.com/",
+      "campaignType": "ホリデーキャンペーン"
+    },
+    {
+      "name": "Newtake Holiday Gift annual up to 62% off",
+      "url": "https://www.newtake.ai/ja",
+      "deadline": null,
+      "titleJa": "Newtake · ホリデーギフト（年間プラン初年度最大62%OFF）",
+      "group": "AIサービス",
+      "field": "動画",
+      "offerType": "年額",
+      "benefit": "年間プラン初年度最大62%OFF＋MAGI-2生成枠最大60回。Kling 4.5 Preview等のクレジットも割引",
+      "description": "AI映像制作Newtakeの年間プランが初年度割引。公式価格表ではPro 43%OFF（月¥8,480、年¥101,760）、Plus 21%OFF（月¥6,580）、Maxは36kクレジットで53%OFF（月¥16,280）で、最大62%OFFの表示。ProはMAGI-2 15回、Maxは60回の無料生成枠付き。公式サイトでKling 4.5 Preview 15%OFF、Seedance 2.5 42%OFF、Nano Banana Pro 10%OFF、GPT Image 2 25%OFFも期間限定表示。",
+      "conditions": "日本公式サイト・公式X（@NewtakeJP、2026-12-11投稿）確認。表示価格は税別、決済時に消費税を計算。年間プランは初年度のみ割引で2年目以降は通常価格（Pro 2年目以降¥177,600/年）。クレジットは毎月リセット・繰越なし。終了日は公式価格表示に明記なし（12/18付PR記事ではクリスマスセール12/29まで、Kling 4.5 Previewの15%OFFは12/24までと案内）。MAGI-2の無料生成回数は公式価格表のプラン表示（Starter/Plus 1回、Pro 15回、Max 60回）。",
+      "discount": 62,
+      "checkedAt": "2026-12-20",
+      "addedAt": "2026-12-20",
+      "serviceSummary": "日本語UIのAI映像制作プラットフォーム。動画・画像・音声生成と編集を1画面で行う。",
+      "serviceUrl": "https://www.newtake.ai/ja",
+      "campaignType": "ホリデーキャンペーン"
+    },
+    {
+      "name": "Meshy Christmas Sale 2026",
+      "url": "https://www.meshy.ai/ja/pricing",
+      "deadline": "2027-01-04T13:59:59+09:00",
+      "titleJa": "Meshy · クリスマスセール（年額初年度最大50%OFF）",
+      "group": "AIサービス",
+      "field": "3D",
+      "offerType": "年額",
+      "benefit": "年額プラン初年度 最大50%OFF（Pro 40%・Premium 50%・Ultra 20%OFF）",
+      "description": "3Dモデル生成のMeshyで、クリスマスセールとして年額プラン初年度が割引。円建て公式価格でProは月あたり¥1,850（通常¥3,084、年額¥22,205一括）、Premiumは月あたり¥3,084（通常¥6,168、年額¥37,008）、Ultraは月あたり¥12,336（通常¥15,420、年額¥148,032）。Freeは毎月100クレジット（カード不要、成果物はCC BY 4.0）。",
+      "conditions": "公式日本語価格ページ（2026-12-20確認、円建てJPY表示）にカウントダウン付きで掲載。終了は2027-01-04 04:59:59 UTC（13:59:59 JST、ページ内の終了日時設定endsAt）。年額プランの初年度のみ割引で2年目以降は通常価格。有料プランは成果物の商用利用・プライベートライセンス（FreeはCC BY 4.0でクレジット表記が必要）。税の扱いは公式ページに明記がないため決済画面で確認。",
+      "discount": 50,
+      "checkedAt": "2026-12-20",
+      "addedAt": "2026-12-20",
+      "serviceSummary": "テキスト・画像から3Dモデルを生成し、テクスチャ・リギング・アニメーションまで行うAIツール。",
+      "serviceUrl": "https://www.meshy.ai/",
+      "campaignType": "クリスマスセール"
     }
   ],
-  "checked_at": "2026-12-19T00:04:06+00:00"
+  "checked_at": "2026-12-20T00:07:00+00:00"
 }

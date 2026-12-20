@@ -303,5 +303,21 @@
     "serviceSummary": "テキストから楽曲を生成するAI音楽サービス。",
     "serviceUrl": "https://suno.com/",
     "campaignType": "ブラックフライデー"
+  },
+  {
+    "name": "JoggAI Black Friday up to double video credits",
+    "url": "https://www.jogg.ai/black-friday/",
+    "deadline": "2026-12-05T13:59:00+09:00",
+    "titleJa": "JoggAI ブラックフライデー · 動画クレジット最大2倍",
+    "group": "AIサービス",
+    "field": "画像・動画",
+    "offerType": "クレジット",
+    "benefit": "対象プランの動画制作クレジットを同じ料金で最大100%増量",
+    "conditions": "新規契約・対象アップグレード限定。増量率は抽選で決まり、同じプランと請求周期での対象更新にも適用。12月4日23:59（米国東部標準時）＝日本時間12月5日13:59まで。",
+    "checkedAt": "2026-11-20",
+    "addedAt": "2026-11-20",
+    "serviceSummary": "AIアバターを使ってプレゼンター付きの動画を作成するサービスです。",
+    "serviceUrl": "https://www.jogg.ai/black-friday/",
+    "campaignType": "ブラックフライデー"
   }
 ]

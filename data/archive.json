@@ -319,5 +319,24 @@
     "serviceSummary": "AIアバターを使ってプレゼンター付きの動画を作成するサービスです。",
     "serviceUrl": "https://www.jogg.ai/black-friday/",
     "campaignType": "ブラックフライデー"
+  },
+  {
+    "name": "Kimi for Science research API credits",
+    "url": "https://www.kimi.ai/news/kimi-for-science-program",
+    "deadline": "2026-12-08",
+    "titleJa": "Kimi for Science",
+    "group": "AIサービス",
+    "field": "研究・API",
+    "offerType": "APIクレジット提供",
+    "benefit": "採択で最高15万元相当（約70億トークン）のKimi APIクレジット",
+    "description": "Moonshot AIが科学研究支援として開始。第1回（首期）応募は2026-12-08締切、以降も批次を順次開放と公式ページに記載（2026-12-07実読）。採択者にAPIクレジット、Kimiチームの技術支援、新モデル優先体験、長期協力機会。現金资助ではなくモデル利用分。",
+    "conditions": "自然科学・工学系及び交差学科の研究者/チーム向け審査制。申請ページはkimi.com/news/kimi-for-science-program（kimi.ai側は日本語なし）。再提出可・最後の内容が有効、結果はメール。地域制限の記載なし。公式X告知11/27。",
+    "discount": null,
+    "starts": "2026-11-27",
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-11-29",
+    "serviceSummary": "Moonshot AIのAIアシスタント。Kimiモデルでのチャット、エージェント、Deep Research、APIを提供。",
+    "serviceUrl": "https://www.kimi.ai/",
+    "campaignType": "研究支援グラント"
   }
 ]

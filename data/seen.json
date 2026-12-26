@@ -972,25 +972,6 @@
       "campaignType": "free_tier"
     },
     {
-      "name": "Claude free full usage reset",
-      "url": "https://support.claude.com/en/articles/17007452-what-is-a-limit-reset",
-      "deadline": "2026-12-11T07:00:00+09:00",
-      "titleJa": "Claude 全プラン無料フルリセット",
-      "group": "AIサービス",
-      "field": "総合AI",
-      "offerType": "利用枠リセット",
-      "benefit": "終了（期限2026-12-11 07:00 JST経過）。未使用のリセットは失効扱い",
-      "description": "Anthropicが2026-11-10に全有料プランへ配布した1回だけ無料の全量リセットは、期限（12/10 14:00 PT＝12/11 07:00 JST）を経て終了。公式limit reset記事は現行「有効期限はオファーごとにSettings>Usageに表示」の一般ルールに変更。なおDuet記事には「リサーチプレビューで配布されたlimit resetは12/15失効」との記載があり、配布分の種類ごとに期限が異なる点は残課題。Fable 5.2ローンチでMax/Ultra等に付与されたFableリセット（1〜3回、2027-03-08まで）は別物として有効。",
-      "conditions": "Pro/Max/Ultra/Teamのユーザー1人1回。Free/Enterpriseは対象外とされる。期限は2026-12-10 14:00 PT（日本時間12-11 07:00・北京時間12-11 06:00）。出典: 公式ヘルプセンター（limit reset）＋公式開発者アカウントX告知（11/10）。日本はClaude利用可能国。",
-      "discount": null,
-      "starts": "2026-11-10",
-      "checkedAt": "2026-12-13",
-      "addedAt": "2026-12-05",
-      "serviceSummary": "AnthropicのAI。文書作成、情報整理、分析、開発などの作業を支援。",
-      "serviceUrl": "https://claude.com/product/overview",
-      "campaignType": "期間限定リセット特典"
-    },
-    {
       "name": "Grok for Builders free Ultra access",
       "url": "https://grok.com/builders",
       "deadline": null,
@@ -1716,7 +1697,61 @@
       "serviceSummary": "OpenAIのAPIプラットフォーム。GPT系モデルを従量課金または対象組織の無料枠で利用。",
       "serviceUrl": "https://platform.openai.com/",
       "campaignType": "常設無料枠"
+    },
+    {
+      "name": "OpenAI Codex holiday usage reset (December 2026)",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "deadline": "2026-12-27T09:00:00+09:00",
+      "titleJa": "OpenAI Codex · ホリデーに追加の利用枠リセット（2回目は12/27 09:00 JSTまで）",
+      "group": "AIサービス",
+      "field": "開発エージェント",
+      "offerType": "期間限定特典",
+      "benefit": "Codex利用者向けに追加の利用枠リセットを2回実施（1回目は2026-12-26朝にほぼ配信済み、2回目は2026-12-27 09:00 JSTまでに配信予定）",
+      "description": "OpenAIのCodex担当Tibo氏（@thsottiaux）がXで告知。2026-12-25 PTに「Reset lands before 1pm PST today」と投稿し、同日遅くに「Mostly propagated. Second reset landing tomorrow by 4pm PST」と続けた。プロモコード不要の自動リセットで、対象アカウントの通常Codex利用枠が回復する。",
+      "conditions": "対象はCodex利用者（投稿にプランの明記なし。無料版・有料版の別、5時間枠・週次枠の別は未記載）。1回目は2026-12-26 04:39 JST時点で告知、2回目は2026-12-25 16:00 PST（2026-12-27 09:00 JST）までに配信予定。地域制限・カード要否の記載なし。対象アカウントかはCodexの Settings > Usage で確認。公式ヘルプに本キャンペーンの個別記載なし（X告知のみ）。",
+      "discount": null,
+      "checkedAt": "2026-12-26",
+      "addedAt": "2026-12-26",
+      "serviceSummary": "OpenAIのコーディングエージェントCodex。ChatGPT Plus/Pro/Businessなどの一部プランで利用できる。",
+      "serviceUrl": "https://developers.openai.com/codex/",
+      "campaignType": "ホリデー特典"
+    },
+    {
+      "name": "Firecrawl Free plan 2x holiday limits",
+      "url": "https://x.com/firecrawl/status/2136504514102394963",
+      "deadline": "2027-01-01",
+      "titleJa": "Firecrawl · Freeプランが2027/1/1まで2倍（2,000クレジット・レート上限アップ）",
+      "group": "AIサービス",
+      "field": "開発・API",
+      "offerType": "期間限定特典",
+      "benefit": "Freeプランのクレジットが2,000（通常1,000/月）、search/scrapeは20 req/min、crawl/batch/sandboxは4 req/min、同時ブラウザ4（通常2）に増量",
+      "description": "Firecrawl公式X（2026-12-25 米国時間、2026-12-26 01:49 JST）の告知。ホリデー期間中、Freeプランの上限が2倍になる。公式のキャンペーン作成ページにも2,000クレジット・各レート・同時ブラウザ4が記載されているが、料金ページは2026-12-26時点で通常の1,000クレジット表記のまま（サイト未反映）。",
+      "conditions": "FirecrawlのFreeプランが対象。カード不要（公式料金ページのFreeプラン表記）。期間は「through Jan 1」で、終了時刻・タイムゾーンの記載なし。期間終了後は通常のFree枠（1,000クレジット/月、search/scrape 10 req/min、crawl/agent 2 req/min、同時ブラウザ2）に戻る。1クレジット=基本のscrape/crawl 1ページ、searchは10結果あたり2クレジット。日本からの利用を除外する記載なし。",
+      "discount": null,
+      "checkedAt": "2026-12-26",
+      "addedAt": "2026-12-26",
+      "serviceSummary": "公開WebページをAI向けのテキストや構造化データに変換する取得・検索API。",
+      "serviceUrl": "https://www.firecrawl.dev/pricing",
+      "campaignType": "ホリデー特典"
+    },
+    {
+      "name": "Fireworks free serverless training (Inkling 2 Small & GLM-5.3-Flash)",
+      "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+      "deadline": "2027-01-07",
+      "titleJa": "Fireworks · Inkling 2 SmallとGLM-5.3-Flashの学習が2027/1/7まで無料",
+      "group": "AIサービス",
+      "field": "モデル学習",
+      "offerType": "期間限定無料",
+      "benefit": "Inkling 2 SmallとGLM-5.3-Flashのサーバーレス学習（LoRAトレーニング）と、学習中のランからのロールアウトサンプリングが2027-01-07まで無料",
+      "description": "Fireworksのホリデー企画。公式ブログ（2026-12-07）と公式ドキュメントによると、対象2モデルの無料学習枠は空き容量で実行され、有料の学習より後回しになる。学習後にSMI・専用デプロイで推論する場合や、セッション終了後のチェックポイントサンプリング、ベースモデルのサンプリングは通常課金。",
+      "conditions": "Fireworksアカウント・APIキー、Python 3.11以上、Training SDK 1.2.44以上が必要。無料枠は1アカウント・1モデルにつき同時1件のアクティブな無料ランまで、トークン・金額の上限は公式記載なし。学習中のチェックポイントからのロールアウトサンプリングは無料、評価・推論・デプロイは有料。期限は2027-01-07（時刻・タイムゾーンの記載なし）。地域制限の記載なし。",
+      "discount": null,
+      "checkedAt": "2026-12-26",
+      "addedAt": "2026-12-26",
+      "serviceSummary": "モデルの学習・推論を提供するAI基盤。",
+      "serviceUrl": "https://fireworks.ai/",
+      "campaignType": "期間限定・無料学習"
     }
   ],
-  "checked_at": "2026-12-25T00:16:11+00:00"
+  "checked_at": "2026-12-26T00:09:33+00:00"
 }

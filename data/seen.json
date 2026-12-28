@@ -991,25 +991,6 @@
       "campaignType": "無料付与プログラム（申請制）"
     },
     {
-      "name": "Qoder MiniMax M4 daily free quota",
-      "url": "https://docs.qoder.com/events/minimax-m4-discount",
-      "deadline": "2026-12-13T01:00:00+09:00",
-      "titleJa": "Qoder · MiniMax M4 毎日無料枠（12/8〜12）",
-      "group": "AIサービス",
-      "field": "開発エージェント",
-      "offerType": "期間限定無料",
-      "benefit": "終了（2026-12-13 01:00 JST経過）。0xの毎日無料枠は打ち切り。ページ記載の20%オフ（0.16x）継続分は終了日未告知",
-      "description": "Qoder InternationalのMiniMax M4毎日無料枠（12/8 01:00 JST〜12/13 01:00 JST）は期間終了。12/13公式ドキュメント実読、ページはまだ[Ended]表記なし。無料枠消滅後、新規・既存の個人有料ユーザー分の0x付与は終了し、0.16x（20%オフ）の継続提供のみページ記載どおり残存（終了日は事前告知制）。後続のStep 5ローンチ40%オフ（0.18x）案件も参照。",
-      "conditions": "終了済み。0.16x割引の適用継続と終了日は同ページ更新で次回確認。無料枠の再実施があれば別案件として追加",
-      "discount": null,
-      "starts": "2026-12-08",
-      "checkedAt": "2026-12-13",
-      "addedAt": "2026-12-08",
-      "serviceSummary": "Qoder（Alibaba系）のエージェント型コーディングプラットフォーム。マルチモデル・クレジット倍率制",
-      "serviceUrl": "https://qoder.com/",
-      "campaignType": "期間限定モデル無料"
-    },
-    {
       "name": "Meta Muse Ember 1.1 free API until December 15",
       "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
       "deadline": "2026-12-16T16:59:00+09:00",
@@ -1700,17 +1681,17 @@
     },
     {
       "name": "OpenAI Codex holiday usage reset (December 2026)",
-      "url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
       "deadline": null,
       "titleJa": "OpenAI Codex · ホリデーに数日間の毎日利用枠リセット（継続中）",
       "group": "AIサービス",
       "field": "開発エージェント",
       "offerType": "期間限定特典",
-      "benefit": "当初の2回リセットから拡大し、数日間は毎日リセットを実施（12/27 07:21 JSTにも実行開始）",
-      "description": "OpenAIのCodex担当Tibo氏（@thsottiaux）がXで「How about I reset every single day for a few days」と告知（2026-12-26 15:40 JST、1.9M表示）。翌朝2026-12-27 07:21 JSTにも「It is time」「Give it 15 mins, should be all set」と配信開始を投稿（654.9K表示）。繰り越し（banked reset）ではなく通常枠の上書きリセット。",
-      "conditions": "対象はCodex利用者（投稿に無料・有料プランや5時間枠・週次枠の別は明記なし）。終了日は「a few days」で未確定。地域制限・カード要否の記載なし。返信欄では一部ユーザーから未反映やタイムラグ、Plusの5時間制限への不満報告あり。対象・反映はCodexの Settings > Usage で確認。公式ヘルプに個別記載なし（X告知のみ）。",
+      "benefit": "数日間は毎日リセットを実施。12/27のPlus遅延は修復済みで、次回は12/28 09:00 JST（12/27 16:00 PST）までに着地と予告",
+      "description": "OpenAIのCodex担当Tibo氏（@thsottiaux）が2026-12-27 10:21 JSTに続報を投稿（2.6M表示）。Plus向けリセットの詰まりは修復済みで、次回リセットも12/27 16:00 PST（12/28 09:00 JST）までに配信予定とした。繰り越し（banked reset）ではなく通常枠の上書きリセット。",
+      "conditions": "対象はCodex利用者（投稿に全プランの明記なし。無料・有料、Team/Businessへの適用差は未確認）。終了日は「a few days」で未確定。地域制限・カード要否の記載なし。12/28 09:00 JST時点の返信欄で「まだリセットが来ていない」との報告や5時間制限への不満あり。反映状況はCodexの Settings > Usage で確認。公式ヘルプに個別記載なし（X告知のみ）。",
       "discount": null,
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "addedAt": "2026-12-26",
       "serviceSummary": "OpenAIのコーディングエージェントCodex。ChatGPT Plus/Pro/Businessなどの一部プランで利用できる。",
       "serviceUrl": "https://developers.openai.com/codex/",
@@ -1787,7 +1768,25 @@
       "serviceSummary": "独自AIチップ（RDU）で高速推論を提供するOpenAI/Anthropic互換APIプラットフォーム。",
       "serviceUrl": "https://cloud.sambanova.ai/",
       "campaignType": "常設無料枠"
+    },
+    {
+      "name": "Perplexity DeepSeek V4.1 Flash and Amazon Ergo 1.0 free (until Jan 31 2027)",
+      "url": "https://x.com/perplexity_ai/status/2137306673471742213",
+      "deadline": "2027-01-31",
+      "titleJa": "Perplexity · DeepSeek V4.1 Flash／Amazon Ergo 1.0が1/31まで無料",
+      "group": "AIサービス",
+      "field": "開発エージェント",
+      "offerType": "期間限定無料",
+      "benefit": "有料Pro／Max／Enterprise向けに、Mac・WindowsアプリとPerplexity CLIで2モデルのオーケストレータ利用が無料",
+      "description": "Perplexity公式X（@perplexity_ai）が2026-12-28 06:56 JSTに告知（24.2K表示）。アプリ内のモデルピッカー、またはCLIの /model で DeepSeek V4.1 Flash または Amazon Ergo 1.0 をオーケストレータとして選んだ場合のトークン利用料が2027-01-31まで無料。公式ヘルプ等への反映は未確認（X告知のみ・サイト未反映）。",
+      "conditions": "対象は有料のPro／Max／Enterpriseプラン加入者（無料ユーザーは対象外）。利用経路はMacアプリ、Windowsアプリ、Perplexity CLIのみ。地域除外の記載なし（Perplexityは日本語公式ページ・国内契約あり）。上限レートや終了後の単価は投稿に記載なし。",
+      "discount": null,
+      "checkedAt": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "serviceSummary": "AI検索・調査・コーディングを複数モデルで進めるAIサービス。Perplexity for EngineeringはデスクトップアプリとCLIで動くコーディングエージェント。",
+      "serviceUrl": "https://www.perplexity.ai/hub/solutions/engineering",
+      "campaignType": "ホリデー特典"
     }
   ],
-  "checked_at": "2026-12-27T00:06:18+00:00"
+  "checked_at": "2026-12-28T00:05:44+00:00"
 }

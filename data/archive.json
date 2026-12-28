@@ -374,5 +374,24 @@
     "serviceSummary": "AnthropicのAI。文書作成、情報整理、分析、開発などの作業を支援。",
     "serviceUrl": "https://claude.com/product/overview",
     "campaignType": "期間限定リセット特典"
+  },
+  {
+    "name": "Qoder MiniMax M4 daily free quota",
+    "url": "https://docs.qoder.com/events/minimax-m4-discount",
+    "deadline": "2026-12-13T01:00:00+09:00",
+    "titleJa": "Qoder · MiniMax M4 毎日無料枠（12/8〜12）",
+    "group": "AIサービス",
+    "field": "開発エージェント",
+    "offerType": "期間限定無料",
+    "benefit": "終了（2026-12-13 01:00 JST経過）。0xの毎日無料枠は打ち切り。ページ記載の20%オフ（0.16x）継続分は終了日未告知",
+    "description": "Qoder InternationalのMiniMax M4毎日無料枠（12/8 01:00 JST〜12/13 01:00 JST）は期間終了。12/13公式ドキュメント実読、ページはまだ[Ended]表記なし。無料枠消滅後、新規・既存の個人有料ユーザー分の0x付与は終了し、0.16x（20%オフ）の継続提供のみページ記載どおり残存（終了日は事前告知制）。後続のStep 5ローンチ40%オフ（0.18x）案件も参照。",
+    "conditions": "終了済み。0.16x割引の適用継続と終了日は同ページ更新で次回確認。無料枠の再実施があれば別案件として追加",
+    "discount": null,
+    "starts": "2026-12-08",
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-08",
+    "serviceSummary": "Qoder（Alibaba系）のエージェント型コーディングプラットフォーム。マルチモデル・クレジット倍率制",
+    "serviceUrl": "https://qoder.com/",
+    "campaignType": "期間限定モデル無料"
   }
 ]

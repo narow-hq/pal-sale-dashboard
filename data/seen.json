@@ -918,25 +918,6 @@
       "addedAt": "2026-11-30"
     },
     {
-      "name": "Perplexity Orchestrator API DeepSeek V4.1 Flash / GLM 5.3 Flash $0",
-      "url": "https://docs.perplexity.ai/docs/resources/changelog",
-      "deadline": "2026-12-15",
-      "titleJa": "Perplexity API",
-      "group": "AIサービス",
-      "field": "生成AI API",
-      "offerType": "API無料",
-      "benefit": "2モデルが12/15までトークン完全無料",
-      "description": "Orchestrator APIで perplexity/deepseek-v4.1-flash と perplexity/glm-5.3-flash の入力・出力・キャッシュ読みが $0.00/1Mトークン（公式changelog。12/15終了）。期間中は組織あたり各モデル1,000,000 TPM・5,000,000 TPH、超過は429で課金なし。Tier 0から呼び出し可。終了後はglm-5.3-flash $0.15/$0.50、deepseek側は公表レートへ復帰。",
-      "conditions": "日本：公式に地理的制限の記載なし・日本語利用規約あり（18歳以上）。APIプロジェクト作成にクレジットカード登録が必要（初回請求なし＝公式Quickstart）。 signup creditでOrchestratorが呼べるかは要確認。Agent API側のglm-5.3-flashも同一TPM/TPH制限が適用。",
-      "discount": null,
-      "starts": "2026-12-02",
-      "checkedAt": "2026-12-03",
-      "addedAt": "2026-12-03",
-      "serviceSummary": "Perplexityの従量課金API。検索付きエージェント呼び出しと、GPT/Claude/Gemini/xAI等サードパーティモデルの統一レートカードを持つ。",
-      "serviceUrl": "https://docs.perplexity.ai/docs/orchestrator/models",
-      "campaignType": "期間限定価格"
-    },
-    {
       "name": "ElevenLabs first month $1",
       "url": "https://elevenlabs.io/pricing",
       "deadline": "2026-12-29",
@@ -1681,17 +1662,17 @@
     },
     {
       "name": "OpenAI Codex holiday usage reset (December 2026)",
-      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
       "deadline": null,
-      "titleJa": "OpenAI Codex · ホリデーに連日の利用枠リセット（12/29も実施）",
+      "titleJa": "OpenAI Codex · ホリデーに連日の利用枠リセット（12/29も翌日分を予告）",
       "group": "AIサービス",
       "field": "開発エージェント",
       "offerType": "期間限定特典",
-      "benefit": "12/29 09:00 JST（12/28 16:00 PST）までに再度リセットを実施（連続4日目相当）",
-      "description": "OpenAIのCodex担当Tibo氏（@thsottiaux）が2026-12-29 08:03 JSTに告知（611.4K表示）。太平洋時間16:00（日本時間12/29 09:00）までに再リセットを配信すると投稿。前日12/28 09:04 JSTにも実施確認投稿あり（閲覧約585万）。繰り越しではなく通常枠の上書きリセット。",
-      "conditions": "対象はCodex利用者（投稿に全プランの明記なし。無料・有料、Team/Businessへの適用差は未確認）。終了日は未確定。地域制限・カード要否の記載なし。返信欄では事前告知を求める声が多い。反映状況はCodexの Settings > Usage で確認。公式ヘルプに個別記載なし（X告知のみ）。",
+      "benefit": "12/29 09:58 JSTに「We will reset again tomorrow」と予告（連続5日目相当、時刻・終了日は未確定）",
+      "description": "OpenAIのCodex担当Tibo氏（@thsottiaux）が2026-12-29 09:58 JSTに「We will reset again tomorrow」と返信投稿（1.8M表示・1,548返信）。親投稿（12/29 08:03 JST）の4pm PSTリセットに続く連続予告。2026-12-30 09:00 JST時点でX上に未着報告もあり。繰り越しではなく通常枠の上書きリセット。",
+      "conditions": "対象はCodex利用者（無料・有料、Team/Businessへの適用差は未明記）。終了日・配信時刻は未確定。地域制限・カード要否の記載なし。保存済み手動リセットを先に使うと直後の全体リセットで消費分が戻らない点に注意（利用者報告）。反映状況はCodexの Settings > Usage で確認。公式ヘルプに個別記載なし（X告知のみ）。",
       "discount": null,
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "addedAt": "2026-12-26",
       "serviceSummary": "OpenAIのコーディングエージェントCodex。ChatGPT Plus/Pro/Businessなどの一部プランで利用できる。",
       "serviceUrl": "https://developers.openai.com/codex/",
@@ -1840,7 +1821,25 @@
       "serviceSummary": "Mistral AIの公式API・開発プラットフォーム（la Plateforme / Mistral Studio）。",
       "serviceUrl": "https://console.mistral.ai/",
       "campaignType": "常設無料枠"
+    },
+    {
+      "name": "OpenRouter Mistral 5 Flash/Nano 50% off",
+      "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+      "deadline": "2026-12-31",
+      "titleJa": "OpenRouter · Mistral 5 Flash / Nano",
+      "group": "AIサービス",
+      "field": "開発・API",
+      "offerType": "API割引",
+      "benefit": "50% OFF（Flash 入力 $0.084 / 出力 $0.24、Nano 入力 $0.042 / 出力 $0.12 / 1Mトークン）",
+      "description": "Mistral AIとNVIDIA（Nemotron Coalition）の共同事前学習によるマルチモーダルモデル（1M文脈）。OpenRouter API（2026-12-30確認）で mistral-5-flash / mistral-5-nano の両方に discount: 0.5 を確認。",
+      "conditions": "2026-12-31までの期間限定割引。OpenRouter経由のAPI利用（グローバル提供・日本利用可、従量課金のためカード/残高が必要）。キャッシュ読取はFlash $0.01/1M・Nano $0.005/1M。別プロバイダー枠はFlash $0.105/$0.30、Nano $0.0525/$0.15。終了後は通常料金に戻る見込み。",
+      "discount": 50,
+      "checkedAt": "2026-12-30",
+      "addedAt": "2026-12-30",
+      "serviceSummary": "複数プロバイダーのAIモデルを統一APIで利用できるルーターサービス。",
+      "serviceUrl": "https://openrouter.ai",
+      "campaignType": "期間限定・モデル割引"
     }
   ],
-  "checked_at": "2026-12-29T00:05:10+00:00"
+  "checked_at": "2026-12-30T00:06:39+00:00"
 }

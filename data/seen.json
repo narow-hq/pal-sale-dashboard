@@ -414,24 +414,6 @@
       "campaignType": "期間限定モデル無料"
     },
     {
-      "name": "Packet Token Factory free until December 16",
-      "url": "https://packet.ai/token-factory-free",
-      "deadline": "2026-12-16T09:00:00+09:00",
-      "titleJa": "packet.ai Token Factory · モデルAPI無料",
-      "group": "AIサービス",
-      "field": "開発・API",
-      "offerType": "期間限定無料",
-      "benefit": "DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Qwen2.5 1.5Bの入出力が無料",
-      "description": "OpenAI互換の推論API。無料期間中は既存・新規アカウントとも対象モデルの入出力が$0。",
-      "conditions": "12/16 09:00 JSTに無料期間終了（公式ページに終了表示を12/17確認）。現在はトークン残高からの従量課金",
-      "discount": null,
-      "checkedAt": "2026-12-17",
-      "addedAt": "2026-11-22",
-      "serviceSummary": "GPUクラウドのpacket.aiが、オープンウェイトモデルを提供するサーバーレス推論API。",
-      "serviceUrl": "https://packet.ai/token-factory",
-      "campaignType": "期間限定モデル無料"
-    },
-    {
       "name": "Kimi Black Friday new-user first-month bargain",
       "url": "https://www.kimi.com/campaign/black-friday/rules",
       "deadline": null,
@@ -970,25 +952,6 @@
       "serviceSummary": "xAIのAIサービス。コーディングエージェント Grok Build、API、Chat、Grok Bot などを1サブスクで。",
       "serviceUrl": "https://x.ai",
       "campaignType": "無料付与プログラム（申請制）"
-    },
-    {
-      "name": "Meta Muse Ember 1.1 free API until December 15",
-      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
-      "deadline": "2026-12-16T16:59:00+09:00",
-      "titleJa": "Meta Muse Ember 1.1 · API無料（12/15まで）",
-      "group": "AIサービス",
-      "field": "開発・API",
-      "offerType": "期間限定無料",
-      "benefit": "Muse Ember 1.1の入出力・キャッシュ入力が無料（OpenRouterの:free経由なら日本からも利用可）",
-      "description": "Metaの小型・高速モデルMuse Ember 1.1。エージェントのサブエージェント用途に向き、テキスト・画像・音声・動画入力に対応。期間中はMeta Model APIのほかGoogle Cloud・OpenCode・OpenRouter・Oracle・Vercelでも$0。",
-      "conditions": "無料は12/15 23:59 PT（日本時間12/16 16:59）まで。終了後は入力$0.07／出力$0.35（100万トークン）、キャッシュ入力$0.002で、長文プレミアムなし。日本からはOpenRouterの無料ルート（meta/muse-ember-1.1:free）で利用できることを公式ページで確認（12/9）。Meta Model API直契約の国別制限とカード要否は未確認。OpenRouterの無料モデルはアカウントのみで利用可、レート制限あり。",
-      "discount": null,
-      "starts": "2026-12-08",
-      "checkedAt": "2026-12-09",
-      "addedAt": "2026-12-09",
-      "serviceSummary": "MetaのモデルAPI（OpenAI互換）。Muse Emberはサブエージェント向けの小型実行モデル。",
-      "serviceUrl": "https://dev.meta.ai/products/meta-model-api",
-      "campaignType": "期間限定モデル無料"
     },
     {
       "name": "Google AI Ultra coding agent pilot (Gemini 4 in 7 tools)",
@@ -1662,17 +1625,17 @@
     },
     {
       "name": "OpenAI Codex holiday usage reset (December 2026)",
-      "url": "https://x.com/thsottiaux/status/2137714741552595054",
-      "deadline": null,
-      "titleJa": "OpenAI Codex · ホリデーに連日の利用枠リセット（12/29も翌日分を予告）",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "deadline": "2026-12-30",
+      "titleJa": "OpenAI Codex · ホリデー毎日リセット一旦終了（12/30分が「しばらく最後」）",
       "group": "AIサービス",
       "field": "開発エージェント",
       "offerType": "期間限定特典",
-      "benefit": "12/29 09:58 JSTに「We will reset again tomorrow」と予告（連続5日目相当、時刻・終了日は未確定）",
-      "description": "OpenAIのCodex担当Tibo氏（@thsottiaux）が2026-12-29 09:58 JSTに「We will reset again tomorrow」と返信投稿（1.8M表示・1,548返信）。親投稿（12/29 08:03 JST）の4pm PSTリセットに続く連続予告。2026-12-30 09:00 JST時点でX上に未着報告もあり。繰り越しではなく通常枠の上書きリセット。",
-      "conditions": "対象はCodex利用者（無料・有料、Team/Businessへの適用差は未明記）。終了日・配信時刻は未確定。地域制限・カード要否の記載なし。保存済み手動リセットを先に使うと直後の全体リセットで消費分が戻らない点に注意（利用者報告）。反映状況はCodexの Settings > Usage で確認。公式ヘルプに個別記載なし（X告知のみ）。",
+      "benefit": "12/30 10:37 JST告知（6pm PST=12/30 11:00 JST頃まで反映）のリセットを実施。「Last one for a bit」と明記し連日リセットは一旦終了",
+      "description": "OpenAIのCodex担当Tibo氏（@thsottiaux）が2026-12-30 10:37 JSTに「OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.」と投稿（3.4M表示・4.9K返信・2.2Kリポスト・22Kいいね）。連日のホリデーリセットは12/30分をもってしばらく終了。12/31 09:00 JST時点で追加延長の公式告知なし。公式サイト未反映（X告知のみ）。",
+      "conditions": "対象はCodex利用者（無料・有料・Team/Businessの適用差は未明記）。繰り越しではなく通常枠の上書きリセット。反映状況はCodexの Settings > Usage で確認。地域制限・カード要否の記載なし。",
       "discount": null,
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "addedAt": "2026-12-26",
       "serviceSummary": "OpenAIのコーディングエージェントCodex。ChatGPT Plus/Pro/Businessなどの一部プランで利用できる。",
       "serviceUrl": "https://developers.openai.com/codex/",
@@ -1839,7 +1802,25 @@
       "serviceSummary": "複数プロバイダーのAIモデルを統一APIで利用できるルーターサービス。",
       "serviceUrl": "https://openrouter.ai",
       "campaignType": "期間限定・モデル割引"
+    },
+    {
+      "name": "Hugging Face ZeroGPU Free Account",
+      "url": "https://huggingface.co/docs/hub/main/spaces-zerogpu",
+      "deadline": null,
+      "titleJa": "Hugging Face · ZeroGPU 無料枠（毎日5分GPU＋2 Spaces無料ホスト）",
+      "group": "AIサービス",
+      "field": "開発・GPU",
+      "offerType": "無料枠",
+      "benefit": "無料アカウントで毎日5分のZeroGPU利用枠（Medium優先度）＋最大2 Spacesの無料ホスティング（未認証でも毎日2分）",
+      "description": "Hugging Face Spaces向けにNVIDIA RTX Pro 6000 Blackwell（large=48GB 1×、xlarge=96GB 2×）を動的割当する共有GPU基盤。最初のGPU利用からちょうど24時間後に日次枠がリセットされる。AI Resource Radar経由で2026-12-31に公式ドキュメントで再確認。",
+      "conditions": "クレジットカード不要（無料アカウント登録のみ）。日本から利用可（Hugging Face規約は米国制裁対象国のみ制限）。自前ホスティングはメール認証済み・アカウント作成30日以上の個人アカウントで最大2 Spacesまで。Gradio SDK専用（PyTorch 2.8.0〜最新）。PROは毎日40分（超過時は$1/10分でクレジット消費）。",
+      "discount": null,
+      "checkedAt": "2026-12-31",
+      "addedAt": "2026-12-31",
+      "serviceSummary": "AIモデル・データセット・デモアプリ（Spaces）の共有プラットフォーム。",
+      "serviceUrl": "https://huggingface.co",
+      "campaignType": "常設無料枠"
     }
   ],
-  "checked_at": "2026-12-30T00:06:39+00:00"
+  "checked_at": "2026-12-31T00:05:16+00:00"
 }

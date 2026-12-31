@@ -412,5 +412,42 @@
     "serviceSummary": "Perplexityの従量課金API。検索付きエージェント呼び出しと、GPT/Claude/Gemini/xAI等サードパーティモデルの統一レートカードを持つ。",
     "serviceUrl": "https://docs.perplexity.ai/docs/orchestrator/models",
     "campaignType": "期間限定価格"
+  },
+  {
+    "name": "Packet Token Factory free until December 16",
+    "url": "https://packet.ai/token-factory-free",
+    "deadline": "2026-12-16T09:00:00+09:00",
+    "titleJa": "packet.ai Token Factory · モデルAPI無料",
+    "group": "AIサービス",
+    "field": "開発・API",
+    "offerType": "期間限定無料",
+    "benefit": "DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Qwen2.5 1.5Bの入出力が無料",
+    "description": "OpenAI互換の推論API。無料期間中は既存・新規アカウントとも対象モデルの入出力が$0。",
+    "conditions": "12/16 09:00 JSTに無料期間終了（公式ページに終了表示を12/17確認）。現在はトークン残高からの従量課金",
+    "discount": null,
+    "checkedAt": "2026-12-17",
+    "addedAt": "2026-11-22",
+    "serviceSummary": "GPUクラウドのpacket.aiが、オープンウェイトモデルを提供するサーバーレス推論API。",
+    "serviceUrl": "https://packet.ai/token-factory",
+    "campaignType": "期間限定モデル無料"
+  },
+  {
+    "name": "Meta Muse Ember 1.1 free API until December 15",
+    "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+    "deadline": "2026-12-16T16:59:00+09:00",
+    "titleJa": "Meta Muse Ember 1.1 · API無料（12/15まで）",
+    "group": "AIサービス",
+    "field": "開発・API",
+    "offerType": "期間限定無料",
+    "benefit": "Muse Ember 1.1の入出力・キャッシュ入力が無料（OpenRouterの:free経由なら日本からも利用可）",
+    "description": "Metaの小型・高速モデルMuse Ember 1.1。エージェントのサブエージェント用途に向き、テキスト・画像・音声・動画入力に対応。期間中はMeta Model APIのほかGoogle Cloud・OpenCode・OpenRouter・Oracle・Vercelでも$0。",
+    "conditions": "無料は12/15 23:59 PT（日本時間12/16 16:59）まで。終了後は入力$0.07／出力$0.35（100万トークン）、キャッシュ入力$0.002で、長文プレミアムなし。日本からはOpenRouterの無料ルート（meta/muse-ember-1.1:free）で利用できることを公式ページで確認（12/9）。Meta Model API直契約の国別制限とカード要否は未確認。OpenRouterの無料モデルはアカウントのみで利用可、レート制限あり。",
+    "discount": null,
+    "starts": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09",
+    "serviceSummary": "MetaのモデルAPI（OpenAI互換）。Muse Emberはサブエージェント向けの小型実行モデル。",
+    "serviceUrl": "https://dev.meta.ai/products/meta-model-api",
+    "campaignType": "期間限定モデル無料"
   }
 ]

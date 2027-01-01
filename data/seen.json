@@ -1625,17 +1625,17 @@
     },
     {
       "name": "OpenAI Codex holiday usage reset (December 2026)",
-      "url": "https://x.com/thsottiaux/status/2138086935554113935",
-      "deadline": "2026-12-30",
-      "titleJa": "OpenAI Codex · ホリデー毎日リセット一旦終了（12/30分が「しばらく最後」）",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "deadline": "2027-01-01",
+      "titleJa": "OpenAI Codex · 元旦10:00 JSTにも追加リセット予告（5pm PST）",
       "group": "AIサービス",
       "field": "開発エージェント",
       "offerType": "期間限定特典",
-      "benefit": "12/30 10:37 JST告知（6pm PST=12/30 11:00 JST頃まで反映）のリセットを実施。「Last one for a bit」と明記し連日リセットは一旦終了",
-      "description": "OpenAIのCodex担当Tibo氏（@thsottiaux）が2026-12-30 10:37 JSTに「OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.」と投稿（3.4M表示・4.9K返信・2.2Kリポスト・22Kいいね）。連日のホリデーリセットは12/30分をもってしばらく終了。12/31 09:00 JST時点で追加延長の公式告知なし。公式サイト未反映（X告知のみ）。",
-      "conditions": "対象はCodex利用者（無料・有料・Team/Businessの適用差は未明記）。繰り越しではなく通常枠の上書きリセット。反映状況はCodexの Settings > Usage で確認。地域制限・カード要否の記載なし。",
+      "benefit": "12/30の「しばらく最後」投稿後、12/31に追加1回リセットを予告し、1/1 07:10 JSTに「5pm PST（日本時間1/1 10:00頃）」と時刻を告知",
+      "description": "OpenAIのCodex担当Tibo氏（@thsottiaux）が2026-12-31 13:13 JSTの謝罪・振り返り投稿（7M表示・7.2K返信・66Kいいね）で「already scheduled another one. See you tomorrow.」と明言し、2027-01-01 07:10 JSTに「5pm PST」（日本時間1/1 10:00頃）と投稿（480.9K表示・1.2K返信・10Kいいね）。公式サイト未反映（X告知のみ）。",
+      "conditions": "対象はCodex利用者（無料・有料・Team/Businessの適用差は未明記）。繰り越しではなく通常枠の上書きリセット。反映状況はCodexの Settings > Usage で確認。地域制限・カード要否の記載なし。なお別投稿（1/1 03:33 JST、1M表示）でCodexアプリに6月以降分析オフでもローカルGit差分を誤送信する不具合があったと報告・修正済み（学習未使用）。",
       "discount": null,
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "addedAt": "2026-12-26",
       "serviceSummary": "OpenAIのコーディングエージェントCodex。ChatGPT Plus/Pro/Businessなどの一部プランで利用できる。",
       "serviceUrl": "https://developers.openai.com/codex/",
@@ -1820,7 +1820,26 @@
       "serviceSummary": "AIモデル・データセット・デモアプリ（Spaces）の共有プラットフォーム。",
       "serviceUrl": "https://huggingface.co",
       "campaignType": "常設無料枠"
+    },
+    {
+      "name": "Perplexity Computer GitHub verification credits ($25/$50, until Jan 31 2027)",
+      "url": "https://www.perplexity.ai/auth/computer/github-trial",
+      "deadline": "2027-01-31",
+      "titleJa": "Perplexity · GitHub認証でComputerクレジット$25〜$50（1/31まで）",
+      "group": "AIサービス",
+      "field": "開発エージェント",
+      "offerType": "期間限定特典",
+      "benefit": "作成90日以上のGitHubアカウントを1回認証すると、Pro/Maxは$50分、無料アカウントは$25分（Lightモード限定）のPerplexity Computerクレジットを付与",
+      "description": "Perplexity公式（@perplexitydevs）が2027-01-01 02:44 JSTに告知（28.9K表示・14返信・162いいね）。日本語の公式認証ページ（perplexity.ai/auth/computer/github-trial）も公開されており、日本から利用可能。有料100,000クレジット（1/3まで）やDeepSeek/Ergo無料とは別件。",
+      "conditions": "作成から90日以上経過したGitHubアカウントが対象（1 GitHubアカウントにつき1 Perplexityアカウント）。公開プロフィール基本情報のみ確認し、リポジトリや非公開データにはアクセスせず、確認後にアクセス許可の取り消しをリクエストする。無料アカウントもカード不要で$25分（Lightモード限定）を受取可。期限は2027-01-31（時刻・タイムゾーン未明記）。",
+      "discount": null,
+      "starts": "2027-01-01",
+      "checkedAt": "2027-01-01",
+      "addedAt": "2027-01-01",
+      "serviceSummary": "複数のAIモデルで調査・タスク実行するAIサービス。Computerで資料・アプリ・リサーチ作業を自動実行できる。",
+      "serviceUrl": "https://www.perplexity.ai/",
+      "campaignType": "ホリデー特典"
     }
   ],
-  "checked_at": "2026-12-31T00:05:16+00:00"
+  "checked_at": "2027-01-01T00:04:52+00:00"
 }

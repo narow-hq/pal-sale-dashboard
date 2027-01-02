@@ -449,5 +449,41 @@
     "serviceSummary": "MetaのモデルAPI（OpenAI互換）。Muse Emberはサブエージェント向けの小型実行モデル。",
     "serviceUrl": "https://dev.meta.ai/products/meta-model-api",
     "campaignType": "期間限定モデル無料"
+  },
+  {
+    "name": "OpenRouter Perplexity Decider V1.3 free extension",
+    "url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free",
+    "deadline": "2026-12-18",
+    "titleJa": "OpenRouter · Perplexity Decider V1.3／Flash 無料延長",
+    "group": "AIサービス",
+    "field": "開発・API",
+    "offerType": "期間限定無料",
+    "benefit": "Decider V1.3とFlashの無料提供を3週間延長",
+    "description": "Perplexity Decider V1.3のOpenRouter無料変種の延長枠。12/18 09:10 JST時点のOpenRouter公式モデルAPI（:free一覧13種）にperplexity製の記載がなく、無料提供終了として記録",
+    "conditions": "12/18時点で終了（公式モデルAPI実測）。終了日・延長上限の公式記載は取得できず",
+    "discount": null,
+    "checkedAt": "2026-12-18",
+    "addedAt": "2026-11-22",
+    "serviceSummary": "複数のプロバイダーのAIモデルを1つのAPIで使えるサービス。",
+    "serviceUrl": "https://openrouter.ai/",
+    "campaignType": "期間限定モデル無料"
+  },
+  {
+    "name": "OpenRouter ERNIE 5.5 Flash Preview free",
+    "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
+    "deadline": "2026-12-18",
+    "titleJa": "OpenRouter · ERNIE 5.5 Flash Preview 無料",
+    "group": "AIサービス",
+    "field": "開発・API",
+    "offerType": "無料枠",
+    "benefit": ":free エンドポイントで無料呼び出し可",
+    "description": "Baidu ERNIE 5.5 Flash Previewの無料変種（baidu/ernie-5.5-flash-preview:free）。12/01にOpenRouter公式モデルAPIでprompt/completion=0を確認済み。12/18 09:10 JST時点の公式APIで:free一覧から消滅を確認し、無料提供終了として記録",
+    "conditions": "12/18時点で終了（公式モデルAPI実測）。期間上限・日次レート制限は公式に未記載のまま終了。代替候補: 同一覧にz-ai/glm-5.3:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5系:freeが現存",
+    "discount": null,
+    "checkedAt": "2026-12-18",
+    "addedAt": "2026-12-01",
+    "serviceSummary": "多数のモデルを1つのAPIで利用できるOpenRouterのアグリゲーター",
+    "serviceUrl": "https://openrouter.ai/",
+    "campaignType": "プレビュー無料枠"
   }
 ]

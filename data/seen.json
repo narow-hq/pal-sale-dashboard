@@ -396,24 +396,6 @@
       "campaignType": "期間限定モデル割引"
     },
     {
-      "name": "OpenRouter Perplexity Decider V1.3 free extension",
-      "url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free",
-      "deadline": "2026-12-18",
-      "titleJa": "OpenRouter · Perplexity Decider V1.3／Flash 無料延長",
-      "group": "AIサービス",
-      "field": "開発・API",
-      "offerType": "期間限定無料",
-      "benefit": "Decider V1.3とFlashの無料提供を3週間延長",
-      "description": "Perplexity Decider V1.3のOpenRouter無料変種の延長枠。12/18 09:10 JST時点のOpenRouter公式モデルAPI（:free一覧13種）にperplexity製の記載がなく、無料提供終了として記録",
-      "conditions": "12/18時点で終了（公式モデルAPI実測）。終了日・延長上限の公式記載は取得できず",
-      "discount": null,
-      "checkedAt": "2026-12-18",
-      "addedAt": "2026-11-22",
-      "serviceSummary": "複数のプロバイダーのAIモデルを1つのAPIで使えるサービス。",
-      "serviceUrl": "https://openrouter.ai/",
-      "campaignType": "期間限定モデル無料"
-    },
-    {
       "name": "Kimi Black Friday new-user first-month bargain",
       "url": "https://www.kimi.com/campaign/black-friday/rules",
       "deadline": null,
@@ -770,24 +752,6 @@
       "serviceSummary": "英Firmableの企業・人物データAPI。ISO 27001/SOC 2/GDPR、判断（Decisions）機能付き",
       "serviceUrl": "https://developer.firmable.ai/",
       "campaignType": "ローンチクレジット"
-    },
-    {
-      "name": "OpenRouter ERNIE 5.5 Flash Preview free",
-      "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
-      "deadline": "2026-12-18",
-      "titleJa": "OpenRouter · ERNIE 5.5 Flash Preview 無料",
-      "group": "AIサービス",
-      "field": "開発・API",
-      "offerType": "無料枠",
-      "benefit": ":free エンドポイントで無料呼び出し可",
-      "description": "Baidu ERNIE 5.5 Flash Previewの無料変種（baidu/ernie-5.5-flash-preview:free）。12/01にOpenRouter公式モデルAPIでprompt/completion=0を確認済み。12/18 09:10 JST時点の公式APIで:free一覧から消滅を確認し、無料提供終了として記録",
-      "conditions": "12/18時点で終了（公式モデルAPI実測）。期間上限・日次レート制限は公式に未記載のまま終了。代替候補: 同一覧にz-ai/glm-5.3:free、google/gemma-4-31b-it:free、nvidia/nemotron-3.5系:freeが現存",
-      "discount": null,
-      "checkedAt": "2026-12-18",
-      "addedAt": "2026-12-01",
-      "serviceSummary": "多数のモデルを1つのAPIで利用できるOpenRouterのアグリゲーター",
-      "serviceUrl": "https://openrouter.ai/",
-      "campaignType": "プレビュー無料枠"
     },
     {
       "name": "Grammarly Pro 55% off Black Friday",
@@ -1571,17 +1535,17 @@
     },
     {
       "name": "WorkBuddy Hy4.1 Flash free until Jan 31 2027",
-      "url": "https://x.com/WorkBuddy_AI/status/2136006847828201710",
+      "url": "https://x.com/WorkBuddy_AI/status/2138551462989082697",
       "deadline": "2027-01-31",
-      "titleJa": "WorkBuddy · Hy4.1 Flashが2027/1/31まで無料（毎日無料枠）",
+      "titleJa": "WorkBuddy · 3モデルが毎日無料クレジット（Hy4.1は1/31、他2種は1/14まで）",
       "group": "AIサービス",
       "field": "総合AI",
       "offerType": "期間限定無料",
-      "benefit": "WorkBuddyで騰訊混元 Hy4.1 Flashを2027-01-31まで無料利用（0.00x、毎日の無料枠内、有料プランはより高い枠）",
-      "description": "騰訊（Tencent）混元の軽量モデルHy4.1 Flash（220B total/12B active、100万トークン文脈）をWorkBuddyの国際版・中国版に同時導入。2026-12-24の公式Xで「Free until Jan 31, 2027」と告知。Tencent Cloudの公式記事では個人版・企業版とも同期間限定無料、毎日無料枠が付き、購読者はより高い枠と記載。",
-      "conditions": "WorkBuddy国際版（workbuddy.ai）または中国版（workbuddy.cn）のクライアント/Webでモデル選択からHy4.1 Flashを選ぶ。国際版の公式利用規約では韓国を別会社、それ以外の地域（日本を含む）はTencent Cloud International Pte. Ltd.が契約主体で、日本除外の記載なし。終了後は通常のクレジット消費または従量課金に戻る。日次無料枠の具体量は公式未公表。入力・アップロード内容は規約上Tencentに広い利用許諾（サービス提供・改善等）を与えるため機密情報は注意。期限のタイムゾーンは公式未記載。",
+      "benefit": "WorkBuddyで毎日の無料クレジットを3モデルに拡大：Hy4.1 Flash（〜1/31）、DeepSeek-V4.1-Flash（〜1/14）、GLM-5.3-Flash（〜1/14）",
+      "description": "WorkBuddy公式X（@WorkBuddy_AI）が2026-12-31 17:22 JSTに年始特典として告知（24.3K表示・36返信・253いいね）。従来のHy4.1 Flash無料（〜1/31）に加え、DeepSeek-V4.1-FlashとGLM-5.3-Flashも2027-01-14まで毎日の無料クレジット対象として明記。公式Webへの個別キャンペーン反映は未確認（X告知・サイト未反映）。",
+      "conditions": "WorkBuddy国際版（workbuddy.ai）または中国版（workbuddy.cn）のクライアント/Web内限定（API枠ではない）。国際版規約上、韓国以外の地域（日本を含む）はTencent Cloud International Pte. Ltd.が契約主体で日本除外の記載なし。日次無料クレジットの上限量は公式未公表。入力・アップロード内容は規約上広い利用許諾を与えるため機密情報は注意。期限のタイムゾーンは公式未記載。",
       "discount": null,
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2027-01-02",
       "addedAt": "2026-12-25",
       "serviceSummary": "文書作成・データ分析・スライド・コーディングなどを自律実行するTencentのAIオフィスエージェント。",
       "serviceUrl": "https://www.workbuddy.ai/",
@@ -1839,7 +1803,26 @@
       "serviceSummary": "複数のAIモデルで調査・タスク実行するAIサービス。Computerで資料・アプリ・リサーチ作業を自動実行できる。",
       "serviceUrl": "https://www.perplexity.ai/",
       "campaignType": "ホリデー特典"
+    },
+    {
+      "name": "Google Antigravity New Year Gemini quota reset (Jan 2027)",
+      "url": "https://x.com/_mohansolo/status/2139131737057951781",
+      "deadline": null,
+      "titleJa": "Google Antigravity · 全ユーザーのGemini枠を年始リセット（1/2告知）",
+      "group": "AIサービス",
+      "field": "開発エージェント",
+      "offerType": "期間限定特典",
+      "benefit": "Antigravityの全ユーザーについて、週次の更新時刻を変えずにGemini利用枠を年始リセット（上書き型）",
+      "description": "Google DeepMindのAntigravity責任者Varun Mohan氏（@_mohansolo）が2027-01-02 07:48 JSTに告知（137.3K表示・638返信・4.6Kいいね）。返信欄で本人が『週次更新ウィンドウを変えない通常リセット』と補足。12/29の年末リセットに続く年始リセットで、公式サイトへの個別反映は未確認（X告知・サイト未反映）。",
+      "conditions": "対象はAntigravityの全ユーザー（無料・有料の除外記載なし）。週次の更新時刻は変更されず、繰り越しではなく上書き型。日本はGoogle Antigravityの提供対象国。",
+      "discount": null,
+      "starts": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "addedAt": "2027-01-02",
+      "serviceSummary": "Google DeepMindのエージェント開発プラットフォーム（Web/App/CLI）。",
+      "serviceUrl": "https://antigravity.google/",
+      "campaignType": "期間限定特典"
     }
   ],
-  "checked_at": "2027-01-01T00:04:52+00:00"
+  "checked_at": "2027-01-02T00:05:55+00:00"
 }
